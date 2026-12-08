@@ -285,8 +285,15 @@ namespace toli_bichig
 
         private void btnAbout_Click(object sender, EventArgs e)
         {
-            MessageBox.Show("Гурван хэлний толь бичиг\nАнгли • Монгол • Орос\n\nҮгс: " + toli.Count,
-                            "Тухай", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            MessageBox.Show(
+                "Гурван хэлний толь бичиг\n" +
+                "Англи • Монгол • Орос\n\n" +
+                "Үгс: " + toli.Count + "\n\n" +
+                "Нэр: М.Даваадулам\n" +
+                "Код: M.SW24D022",
+                "Тухай",
+                MessageBoxButtons.OK,
+                MessageBoxIcon.Information);
         }
 
         private void btnExit_Click(object sender, EventArgs e)
